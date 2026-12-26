@@ -1,6 +1,6 @@
 # PaulineNarvas.com
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 When I was younger, I wanted to have my own website domain after my name.
 
